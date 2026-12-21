@@ -9,6 +9,8 @@ This repository is part of my [portfolio](https://alxhdd.com) automation system.
 
 - **[Daimonion](https://daimonion.dev)** — Your command center for every AI tool. Frictionless. Entirely yours. Work in Claude Code, Codex or Grok, or all three at once: what one learns, they all know.
 
+- **[Daimonion Adapters](https://daimonion.dev)** — The part of Daimonion that lives on your machine. Run it once and Daimonion stays wired into your AI tools: every session, in every tool, has your kernel behind it without you lifting a finger.
+
 - **[FIP Tracker — a free tool for tracking a cat through FIP](https://fiptracker.com)** — A free, self-hostable web app that helps caregivers track a cat through feline infectious peritonitis — weight, temperature, appetite, symptoms and bloodwork turned into trend charts, shareable with a vet or a partner. Built during my own cat's FIP scare.
 
 - **[KISUKE](https://kisukeproject.pl)** — A multimodel AI assistant built on Celery, Redis, and async queues — no slash commands, no babysitting. Drop anything in and he figures out what it is, where it goes, and when to bring it back. He manages his own context, routes information to the right database by type, and runs daily aggregation so nothing falls through the cracks. Before anything sensitive hits a cloud model, a sanitization layer strips it first. Second brain. Personal assistant. Occasional pain in the ass.
